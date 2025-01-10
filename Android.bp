@@ -1,0 +1,24 @@
+package {
+    default_visibility: [":__subpackages__"],
+    default_applicable_licenses: ["external_jakarta.inject.metadata_license"],
+}
+
+license {
+    name: "external_jakarta.inject.metadata_license",
+    visibility: [":__subpackages__"],
+    license_kinds: [
+        "SPDX-license-identifier-Apache-2.0",
+    ],
+    license_text: [
+        "LICENSE",
+    ],
+}
+
+java_library {
+    name: "jakarta.inject",
+    srcs: ["src/main/java/jakarta/**/*.java"],
+    host_supported: true,
+    visibility: [
+        "//external/dagger2",
+    ],
+}
