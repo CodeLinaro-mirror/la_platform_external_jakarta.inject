@@ -4,7 +4,7 @@ description: "Java standard dependency injection library."
 third_party {
   homepage: "https://jakarta.ee/"
   identifier {
-    type: "GIT"
+    type: "Git"
     value: "https://github.com/jakartaee/inject"
     primary_source: true
     version: "2.0.1"
