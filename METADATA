@@ -1,15 +1,19 @@
 name: "jakarta.inject"
 description: "Java standard dependency injection library."
-
 third_party {
+  version: "2.0.1"
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2024
+    month: 12
+    day: 18
+  }
   homepage: "https://jakarta.ee/"
   identifier {
     type: "Git"
     value: "https://github.com/jakartaee/inject"
+    version: "2245ce771974581993c36975868bb1b96f06167c"
+    closest_version: "2.0.1"
     primary_source: true
-    version: "2.0.1"
   }
-  version: "2.0.1"
-  last_upgrade_date { year: 2024 month: 12 day: 18 }
-  license_type: NOTICE
 }
