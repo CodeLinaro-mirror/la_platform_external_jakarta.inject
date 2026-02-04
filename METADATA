@@ -12,7 +12,7 @@ third_party {
   identifier {
     type: "Git"
     value: "https://github.com/jakartaee/inject"
-    version: "2245ce771974581993c36975868bb1b96f06167c"
+    version: "80c9e1267db53d0d5fd7b2afb2fe6a6283a3f43a"
     closest_version: "2.0.1"
     primary_source: true
   }
